@@ -19,6 +19,10 @@ Trackers with `https://` addresses are not supported.
 Like any BitTorrent app, it uploads to other people while it downloads (100 KB/s at most).
 Use it only with content that you have the right to download and share.
 
+## Install
+
+Download the `.deb` from [Releases](https://github.com/aloadir/TorrentStream/releases) and open it with Filza on the iPad.
+
 ## Build
 
 On Debian 13:
@@ -70,6 +74,10 @@ Nothing in `core/` depends on iOS screens, so it also compiles on Linux for test
 - The app is compiled with the iOS 11.4 SDK and targets iOS 9.0. The 9.3 and 10.3 SDKs from Theos are
   incomplete, and linking fails with them.
 - Downloaded videos are deleted with **Stop & delete**, when another link is opened, and when the app starts.
+
+## License
+
+The code in this repository is under the [MIT License](LICENSE). The libraries below keep their own licenses.
 
 ## Libraries
 
