@@ -1,0 +1,4 @@
+#!/bin/sh
+# Refresh the Home Screen icon cache so the app shows up.
+su mobile -c uicache || true
+exit 0

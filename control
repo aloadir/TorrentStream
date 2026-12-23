@@ -1,0 +1,9 @@
+Package: com.torrentstream.ipad
+Name: TorrentStream
+Version: 2.2.1
+Architecture: iphoneos-arm
+Description: Plays MP4 and MKV videos from magnet links while they download (iPad 2, iOS 9)
+Maintainer: TorrentStream <torrentstream@example.com>
+Author: TorrentStream <torrentstream@example.com>
+Section: Multimedia
+Depends: firmware (>= 9.0)

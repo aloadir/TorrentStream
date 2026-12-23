@@ -1,0 +1,6 @@
+# Made by the build
+.theos/
+packages/
+# Made by build-libs.sh
+lib/
+third_party/
